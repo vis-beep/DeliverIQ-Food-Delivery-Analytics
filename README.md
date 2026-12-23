@@ -95,6 +95,6 @@ DeliverIQ/
 
 ## Author
 
-**Vishnu Badiger**
-CSE (Data Science)
+**Vishnu Badiger** ,
+CSE (Data Science) ,
 Dayananda Sagar University
