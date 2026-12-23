@@ -95,6 +95,6 @@ DeliverIQ/
 
 ## Author
 
-**Vishnu Badiger** (USN: ENG25DS0147)
-CSE (Data Science), Section DS C (C2)
+**Vishnu Badiger**
+CSE (Data Science)
 Dayananda Sagar University
